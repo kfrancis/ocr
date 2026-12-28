@@ -165,7 +165,7 @@ jobs:
       - name: Setup .NET Core
         uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: 9.0.x
+          dotnet-version: 11.0.x
 
       # Get a short-lived NuGet API key
       - name: NuGet login (OIDC → temp API key)
