@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net9.0-android;net9.0-ios;net9.0-maccatalyst</TargetFrameworks>
-    <!--<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net9.0-windows10.0.19041.0</TargetFrameworks>-->
+    <TargetFrameworks>net11.0-android;net11.0-ios;net11.0-maccatalyst</TargetFrameworks>
+    <!--<TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net11.0-windows10.0.19041.0</TargetFrameworks>-->
     <OutputType>Exe</OutputType>
     <RootNamespace>OcrSample</RootNamespace>
     <UseMaui>true</UseMaui>
@@ -11,7 +11,7 @@
     <MauiStrictXamlCompilation>true</MauiStrictXamlCompilation>
     <MauiEnableXamlCBindingWithSourceCompilation>true</MauiEnableXamlCBindingWithSourceCompilation>
     
-    <MauiVersion>9.0.90</MauiVersion>
+    <MauiVersion>11.0.0</MauiVersion>
     <NoWarn>CS2045</NoWarn>
     <!-- Display name -->
     <ApplicationTitle>OcrSample</ApplicationTitle>

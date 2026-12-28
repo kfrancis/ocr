@@ -1,7 +1,7 @@
 {
   "sdk": {
-    "version": "9.0.305",
-    "rollForward": "latestMajor",
+    "version": "11.0.100",
+    "rollForward": "latestFeature",
     "allowPrerelease": false
   },
   "msbuild-sdks": {
